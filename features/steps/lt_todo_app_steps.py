@@ -10,7 +10,7 @@ urllib3.disable_warnings()
 
 @given('I go to 4davanceboy to add item')
 def step(context):
-    context.helperfunc.open('https://lambdatest.github.io/sample-todo-app/')
+    context.helperfunc.open('https://www.testmuai.com/selenium-playground/todo-app/')
     # context.helperfunc.maximize() # This will not work for linux since there is open issue with webdriver for this. 
 
 @then('I Click on first checkbox and second checkbox')
@@ -30,9 +30,4 @@ def click_on_add_button(context):
 def see_login_message(context):
     added_item = context.helperfunc.find_by_xpath("//input[@name='li6']/following-sibling::span").text
 
-    time.sleep(10)
-
-    if added_item in "Yey, Let's add it to list":
-        return True
-    else:
-        return False
+    assert added_item == "Yey, Let's add it to list"
