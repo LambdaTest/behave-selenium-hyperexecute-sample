@@ -19,7 +19,6 @@ env:
 cacheKey: 'mac-{{ checksum "requirements.txt" }}'
 cacheDirectories:
   - pip_cache
-# Details about HTML Formatter at https://pypi.org/project/behave-html-formatter/
 runtime:
   language: python
   version: "3.11"
