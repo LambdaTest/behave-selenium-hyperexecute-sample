@@ -1,4 +1,3 @@
-ConfigParser
 selenium>=4.27.0
 flake8
 autopep8
