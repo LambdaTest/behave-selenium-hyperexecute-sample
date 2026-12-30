@@ -2,7 +2,6 @@ from selenium import webdriver
 import os
 from configparser import ConfigParser
 from selenium.webdriver.common.keys import Keys
-import time
 from behave import given, when, then
 import urllib3
 
@@ -30,4 +29,5 @@ def click_on_add_button(context):
 def see_login_message(context):
     added_item = context.helperfunc.find_by_xpath("//input[@name='li6']/following-sibling::span").text
 
-    assert added_item == "Yey, Let's add it to list"
+    expected = "Yey, Let's add it to list"
+    assert added_item == expected, f"Expected '{expected}', got '{added_item}'"
